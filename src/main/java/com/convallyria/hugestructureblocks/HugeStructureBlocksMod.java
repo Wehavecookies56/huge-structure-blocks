@@ -14,7 +14,7 @@ public class HugeStructureBlocksMod {
     public static final String NAME = "Huge Structure Blocks";
     public static final String VERSION = "1.0.0";
 
-    public static final int NEW_STRUCTURE_SIZE = 512;
+    public static final int NEW_STRUCTURE_SIZE = 4096;
 
     public static final Logger LOGGER = LogManager.getLogger();
 
